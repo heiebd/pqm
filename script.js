@@ -6,7 +6,7 @@
 const COIN_CONFIG = {
   name: "Post Quantum Montra",
   ticker: "$PQM",
-  contractAddress: "PQMxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxMONTRA",
+  contractAddress: "0x703a29ffdfd6cbea505c9694787e69c4d77c7047",
   links: {
     buy: "https://montramarkets.xyz",
     chart: "https://montramarkets.xyz",
