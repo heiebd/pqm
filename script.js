@@ -10,7 +10,7 @@ const COIN_CONFIG = {
   links: {
     buy: "https://montramarkets.xyz",
     chart: "https://montramarkets.xyz",
-    twitter: "https://x.com/",
+    twitter: "https://x.com/PQM_Elysium",
     telegram: "https://t.me/",
   },
 };
