@@ -1,10 +1,10 @@
 /**
  * ============================================================================
- * QUANTUM MONTRA ($PQM) CONFIG — Update CA and social links before launch!
+ * POST QUANTUM MONTRA ($PQM) CONFIG — Update CA and social links before launch!
  * ============================================================================
  */
 const COIN_CONFIG = {
-  name: "Quantum Montra",
+  name: "Post Quantum Montra",
   ticker: "$PQM",
   contractAddress: "PQMxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxMONTRA",
   links: {
@@ -16,10 +16,10 @@ const COIN_CONFIG = {
 };
 
 const QUANTUM_LEVELS = [
-  { min: 0, rank: "State: Qubit Idle", quote: '"Every pixel is entangled. Trade $PQM on montramarkets.xyz."' },
+  { min: 0, rank: "State: Qubit Idle", quote: '"Post-quantum ready. Trade $PQM on montramarkets.xyz."' },
   { min: 5, rank: "State: Superposition ⚛️", quote: '"Matrix energy charging... cyan levels rising!"' },
-  { min: 15, rank: "State: Entangled Core 💠", quote: '"Zero tax. Pure pixel-matrix momentum."' },
-  { min: 30, rank: "State: Quantum Whale 👑", quote: '"Maximum coherence achieved on montramarkets.xyz."' },
+  { min: 15, rank: "State: Entangled Core 💠", quote: '"Zero tax. Pure post-quantum meme momentum."' },
+  { min: 30, rank: "State: Quantum Whale 👑", quote: '"Certified pqm.lat Whale on montramarkets.xyz."' },
 ];
 
 function applyCoinConfig() {

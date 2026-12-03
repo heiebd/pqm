@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Quantum Montra ($PQM) — Pixel Matrix Mint-Cyan Theme (Mobile-First)
+   Post Quantum Montra ($PQM) — Pixel Matrix Mint-Cyan Theme (Mobile-First)
    ========================================================================== */
 
 :root {
@@ -276,7 +276,7 @@ img {
 }
 
 .hero h1 {
-  font-size: clamp(2.15rem, 4.8vw, 4rem);
+  font-size: clamp(1.9rem, 4.5vw, 3.8rem);
   margin-bottom: 16px;
 }
 
