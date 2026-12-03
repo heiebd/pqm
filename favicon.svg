@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" rx="20" fill="#041114"/>
+  <!-- Subtle pixel grid -->
+  <path d="M25 0V100 M50 0V100 M75 0V100 M0 25H100 M0 50H100 M0 75H100" stroke="#0C2A2E" stroke-width="1.5"/>
+  <defs>
+    <linearGradient id="qm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8EFFDE"/>
+      <stop offset="55%" stop-color="#45ECC7"/>
+      <stop offset="100%" stop-color="#17D5D0"/>
+    </linearGradient>
+  </defs>
+  <!-- Montra geometric emblem -->
+  <path d="M18 28 H38 V44 L46 36 V28 H54 V36 L62 44 V28 H82 V48 H62 L82 68 V80 H66 L50 62 L34 80 H18 V68 L38 48 H18 Z" fill="url(#qm)"/>
+</svg>

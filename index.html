@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quantum Montra ($PQM) — Launching on MontraMarkets</title>
+  <meta name="description" content="Quantum Montra ($PQM) — Pixel-matrix quantum meme energy launching on montramarkets.xyz. 0% tax, pure community velocity." />
+  <meta name="theme-color" content="#040C0E" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Quantum Montra ($PQM)" />
+  <meta property="og:title" content="Quantum Montra ($PQM) — Launching on montramarkets.xyz" />
+  <meta property="og:description" content="Pixel-matrix quantum meme energy launching on montramarkets.xyz. 0% tax, pure community velocity." />
+  <meta property="og:image" content="assets/pqm-logo.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Quantum Montra ($PQM) — Launching on montramarkets.xyz" />
+  <meta name="twitter:description" content="Pixel-matrix quantum meme energy launching on montramarkets.xyz." />
+  <meta name="twitter:image" content="assets/pqm-logo.png" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="toast" class="toast" role="status" aria-live="polite">Contract copied! Quantum link synced ⚛️</div>
+  <div id="confetti-container" class="confetti-container" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <img src="assets/pqm-logo.png" alt="$PQM Logo" class="brand-logo" />
+        <span class="brand-text">
+          <span class="brand-name" data-coin-name>Quantum Montra</span>
+          <span class="brand-ticker" data-coin-ticker>$PQM</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#lore">Lore</a>
+        <a href="#tokenomics">Tokenomics</a>
+        <a href="#how-to-buy">How to Buy</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://t.me/" class="btn btn-sm btn-ghost nav-tg" data-link="telegram" target="_blank" rel="noopener noreferrer">Telegram</a>
+        <a href="https://montramarkets.xyz" class="btn btn-sm btn-primary" data-link="buy" target="_blank" rel="noopener noreferrer">Buy $PQM</a>
+        <button id="menu-toggle" class="menu-toggle" aria-label="Toggle Menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="mobile-menu" hidden>
+      <a href="#lore">Lore</a>
+      <a href="#tokenomics">Tokenomics</a>
+      <a href="#how-to-buy">How to Buy</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#faq">FAQ</a>
+      <div class="mobile-menu-ctas">
+        <a href="https://t.me/" class="btn btn-ghost" data-link="telegram" target="_blank" rel="noopener noreferrer">Telegram</a>
+        <a href="https://x.com/" class="btn btn-primary" data-link="twitter" target="_blank" rel="noopener noreferrer">𝕏 Twitter</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="pill-badge">
+            <span class="live-dot"></span>
+            Launching on montramarkets.xyz &bull; 0% Tax
+          </div>
+          <h1>
+            <span data-coin-name>Quantum Montra</span><br />
+            Enter <span class="highlight" data-coin-ticker>$PQM</span>
+          </h1>
+          <p class="hero-subtitle">
+            Forged inside the dark pixel matrix. Glowing mint-to-cyan quantum grid energy launching straight onto <strong>montramarkets.xyz</strong>.
+          </p>
+
+          <!-- Contract Address -->
+          <div class="ca-box">
+            <span class="ca-label">CA</span>
+            <code id="ca-text" class="ca-value">PQMxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxMONTRA</code>
+            <button id="copy-ca-btn" class="btn btn-sm btn-primary" type="button">Copy</button>
+          </div>
+
+          <div class="hero-ctas">
+            <a href="https://montramarkets.xyz" class="btn btn-lg btn-primary" data-link="buy" target="_blank" rel="noopener noreferrer">
+              ⚡ Buy on MontraMarkets
+            </a>
+            <a href="https://montramarkets.xyz" class="btn btn-lg btn-ghost" data-link="chart" target="_blank" rel="noopener noreferrer">
+              📊 montramarkets.xyz
+            </a>
+            <a href="https://x.com/" class="btn btn-lg btn-ghost" data-link="twitter" target="_blank" rel="noopener noreferrer">
+              𝕏 Twitter
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-chip">
+              <span class="stat-num">1B</span>
+              <span class="stat-label">Total Supply</span>
+            </div>
+            <div class="stat-chip">
+              <span class="stat-num">0/0</span>
+              <span class="stat-label">Buy / Sell Tax</span>
+            </div>
+            <div class="stat-chip">
+              <span class="stat-num">Q-LED</span>
+              <span class="stat-label">Matrix Core</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Quantum Matrix Card -->
+        <div class="hero-mascot-wrap">
+          <div class="mascot-card">
+            <div class="mascot-top-bar">
+              <span class="status-dot"></span>
+              <span id="quantum-rank" class="rank-pill">State: Qubit Idle</span>
+              <span class="charge-score">Charge: <strong id="charge-count">0</strong></span>
+            </div>
+
+            <button id="charge-btn" class="mascot-stage" type="button" aria-label="Charge Quantum Montra Matrix">
+              <div class="logo-frame">
+                <img id="mascot-img" class="mascot-img" src="assets/pqm-logo.png" alt="Quantum Montra ($PQM) Pixel Matrix Logo" />
+              </div>
+              <span class="charge-hint">⚛️ Tap to Charge the Matrix!</span>
+            </button>
+
+            <div class="vibe-switch" aria-label="Matrix visual mode">
+              <span class="vibe-label">Spectrum:</span>
+              <button class="vibe-btn active" type="button" data-filter="none">Quantum LED</button>
+              <button class="vibe-btn" type="button" data-filter="saturate(1.4) brightness(1.08)">Overdrive</button>
+              <button class="vibe-btn" type="button" data-filter="hue-rotate(25deg) saturate(1.2)">Deep Cyan</button>
+              <button class="vibe-btn" type="button" data-filter="contrast(1.25) brightness(0.95)">Void Grid</button>
+            </div>
+
+            <p id="quantum-quote" class="mascot-quote">"Every pixel is entangled. Trade $PQM on montramarkets.xyz."</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Infinite Marquee -->
+    <div class="marquee-wrap" aria-hidden="true">
+      <div class="marquee-track">
+        <span>⚛️ QUANTUM MONTRA ($PQM)</span>
+        <span>🚀 LAUNCHING ON MONTRAMARKETS.XYZ</span>
+        <span>💠 PIXEL MATRIX PROTOCOL</span>
+        <span>⚡ 0% BUY / SELL TAX</span>
+        <span>💎 PURE QUANTUM MEME ENERGY</span>
+        <span>⚛️ QUANTUM MONTRA ($PQM)</span>
+        <span>🚀 LAUNCHING ON MONTRAMARKETS.XYZ</span>
+        <span>💠 PIXEL MATRIX PROTOCOL</span>
+        <span>⚡ 0% BUY / SELL TAX</span>
+        <span>💎 PURE QUANTUM MEME ENERGY</span>
+      </div>
+    </div>
+
+    <!-- Lore -->
+    <section id="lore" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">SYSTEM LORE</span>
+          <h2>Why Quantum Montra?</h2>
+        </div>
+
+        <div class="lore-grid">
+          <article class="card card-glow">
+            <div class="card-icon">💠</div>
+            <h3>Pixel-Grid DNA</h3>
+            <p>
+              Built pixel by pixel on a glowing mint-to-cyan matrix. Unmistakable retro-quantum visuals engineered to dominate feeds.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">⚡</div>
+            <h3>Native to MontraMarkets</h3>
+            <p>
+              Launching directly on <strong>montramarkets.xyz</strong> — seamless discovery, instant trading, and zero unnecessary friction.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">⚛️</div>
+            <h3>0% Tax, 100% Community</h3>
+            <p>
+              No hidden fees, no bloated fake utility roadmaps. Just clean token math and unstoppable quantum community momentum.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tokenomics -->
+    <section id="tokenomics" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">TOKENOMICS</span>
+          <h2>Quantum Supply Matrix</h2>
+          <p>Balanced allocation built for deep liquidity and zero friction on montramarkets.xyz.</p>
+        </div>
+
+        <div class="tokenomics-grid">
+          <div class="card token-visual">
+            <div class="donut-chart" aria-label="Token distribution chart">
+              <div class="donut-hole">
+                <strong>1,000,000,000</strong>
+                <span>$PQM Supply</span>
+              </div>
+            </div>
+            <ul class="legend">
+              <li><span class="dot dot-1"></span> 90% Liquidity Pool (Burned)</li>
+              <li><span class="dot dot-2"></span> 5% Market Growth &amp; Listings</li>
+              <li><span class="dot dot-3"></span> 5% Community Quantum Rewards</li>
+            </ul>
+          </div>
+
+          <div class="token-cards">
+            <div class="mini-stat-card">
+              <span class="mini-label">Buy / Sell Tax</span>
+              <strong class="mini-val">0% / 0%</strong>
+            </div>
+            <div class="mini-stat-card">
+              <span class="mini-label">Launch Venue</span>
+              <strong class="mini-val">MontraMarkets</strong>
+            </div>
+            <div class="mini-stat-card">
+              <span class="mini-label">Liquidity</span>
+              <strong class="mini-val">Burned 🔥</strong>
+            </div>
+            <div class="mini-stat-card">
+              <span class="mini-label">Ticker</span>
+              <strong class="mini-val" data-coin-ticker>$PQM</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How to Buy -->
+    <section id="how-to-buy" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">EXECUTION</span>
+          <h2>How to Buy $PQM</h2>
+        </div>
+
+        <div class="steps-grid">
+          <div class="card step-card">
+            <span class="step-num">01</span>
+            <h3>Connect Wallet</h3>
+            <p>Prepare your self-custody wallet (Phantom, Rabby, or MetaMask) and keep your recovery phrase offline.</p>
+          </div>
+
+          <div class="card step-card">
+            <span class="step-num">02</span>
+            <h3>Open MontraMarkets</h3>
+            <p>Head straight to <a href="https://montramarkets.xyz" class="inline-link" data-link="buy" target="_blank" rel="noopener noreferrer">montramarkets.xyz</a> and connect your wallet.</p>
+          </div>
+
+          <div class="card step-card">
+            <span class="step-num">03</span>
+            <h3>Buy $PQM</h3>
+            <p>Find <strong>Quantum Montra ($PQM)</strong> or paste the Contract Address above and execute your swap.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Roadmap -->
+    <section id="roadmap" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">TRAJECTORY</span>
+          <h2>Quantum Phases</h2>
+        </div>
+
+        <div class="roadmap-grid">
+          <div class="card phase-card">
+            <span class="phase-badge">Phase 1: Qubit Boot</span>
+            <ul>
+              <li>✅ Pixel Matrix Brand &amp; Site Live</li>
+              <li>✅ Launch on montramarkets.xyz</li>
+              <li>✅ First 1,000 Quantum Holders</li>
+            </ul>
+          </div>
+
+          <div class="card phase-card">
+            <span class="phase-badge">Phase 2: Entanglement</span>
+            <ul>
+              <li>🔄 Trending on MontraMarkets</li>
+              <li>🔄 DexScreener, CG &amp; CMC</li>
+              <li>🔄 Community Pixel Meme Raids</li>
+            </ul>
+          </div>
+
+          <div class="card phase-card">
+            <span class="phase-badge">Phase 3: Hyper Core</span>
+            <ul>
+              <li>💠 Global CEX Expansion</li>
+              <li>⚛️ Quantum Montra Sticker &amp; PFP Kit</li>
+              <li>🚀 Full Matrix Domination</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section">
+      <div class="container faq-wrap">
+        <div class="section-header">
+          <span class="section-tag">FAQ</span>
+          <h2>Questions?</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>What is Quantum Montra ($PQM)?</summary>
+            <p>$PQM is a community-driven meme coin inspired by the glowing mint-cyan pixel matrix, launching on montramarkets.xyz.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Where can I buy $PQM?</summary>
+            <p>You can buy and trade $PQM directly on <a href="https://montramarkets.xyz" class="inline-link" data-link="buy" target="_blank" rel="noopener noreferrer">montramarkets.xyz</a>.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Is there any buy or sell tax?</summary>
+            <p>Zero. 0% buy tax and 0% sell tax.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/pqm-logo.png" alt="$PQM" class="footer-logo" />
+        <strong data-coin-name>Quantum Montra</strong>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://montramarkets.xyz" data-link="buy" target="_blank" rel="noopener noreferrer">montramarkets.xyz</a>
+        <a href="https://x.com/" data-link="twitter" target="_blank" rel="noopener noreferrer">Twitter / X</a>
+        <a href="https://t.me/" data-link="telegram" target="_blank" rel="noopener noreferrer">Telegram</a>
+      </div>
+
+      <p class="disclaimer">
+        Disclaimer: $PQM (Quantum Montra) is a meme coin created solely for entertainment with no intrinsic value or expectation of financial return. Not financial advice.
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
