@@ -8,8 +8,8 @@ const COIN_CONFIG = {
   ticker: "$PQM",
   contractAddress: "0x703a29ffdfd6cbea505c9694787e69c4d77c7047",
   links: {
-    buy: "https://montramarkets.xyz",
-    chart: "https://montramarkets.xyz",
+    buy: "https://montramarkets.xyz/token/0x703a29ffdfd6cbea505c9694787e69c4d77c7047",
+    chart: "https://montramarkets.xyz/token/0x703a29ffdfd6cbea505c9694787e69c4d77c7047",
     twitter: "https://x.com/PQM_Elysium",
     telegram: "https://t.me/",
   },
